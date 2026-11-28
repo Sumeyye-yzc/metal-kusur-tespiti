@@ -3,7 +3,7 @@ import tensorflow as tf
 import numpy as np
 from PIL import Image
 
-model = tf.keras.models.load_model("metal_kusur_modeli.keras")
+model = tf.keras.models.load_model("metal_kusur_modeli (1).keras")
 
 class_names = ['crazing', 'inclusion', 'patches', 'pitted_surface', 'rolled-in_scale', 'scratches']
 tr_names = {
